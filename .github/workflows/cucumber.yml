@@ -1,0 +1,4 @@
+name: Cucumber pipeline
+
+on:
+jobs:
